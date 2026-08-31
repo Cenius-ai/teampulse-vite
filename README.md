@@ -41,7 +41,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Folder layout: `backend/`, `frontend/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Built in Vite (64 files). See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
+Folder layout: `backend/`, `frontend/`. `./install.sh` gets you from a fresh clone to a running instance with sample data in a single step. Built in Vite (53 files). See [`INSTALL.md`](INSTALL.md) for complete setup instructions.
 
 ## Usage guide
 
